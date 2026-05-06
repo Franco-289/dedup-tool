@@ -1,0 +1,6 @@
+customer_id,name,email,city
+1,John Smith,john@example.com,New York
+2,Sarah Jones,sarah@example.com,Boston
+3,Mike Brown,mike@example.com,Chicago
+4,Amy Green,amy@example.com,Miami
+5,Chris Lee,chris@example.com,Seattle
